@@ -28,13 +28,13 @@ Current Roadmap
 
 ☑ 5K Games: Learned basic rules, still making tactical blunders.
 ☑ 21K Games: Achieved 85%+ accuracy, finding forced mates, and playing clean games.
-□ 100K Games (Next Milestone): Scaling data generation to build deeper positional understanding and mitigate diminishing returns.
+☑ 100K Games Scaling data generation to build deeper positional understanding and mitigate diminishing returns.
 
 ---
 
 🗂️ Network Naming Conventions
 
-To maintain a clean and organized repository, we use a strict naming convention for our .pt and .nnue weight files.
+To maintain a clean and organized repository, we use a strict naming convention for our .pt and .nn weight files.
 
 Standard Hex Format:
 Similar to Stockfish's standard, ensuring professional compatibility.
