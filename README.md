@@ -1,7 +1,5 @@
 # AlphaForce-Neural-Networks
 
----
-
 AlphaForce-Neural-Networks 🧠♟️
 
 Welcome to the official repository for AlphaForce-Neural-Networks, the specialized neural network weights and training data for the Berserker chess engine.
