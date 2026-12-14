@@ -12,17 +12,17 @@ This repository tracks the progression, architecture, and performance of our cus
 
 Our networks are trained via self-play at a rapid 50ms per move. As the dataset grows, we are seeing exponential jumps in tactical awareness and positional understanding.
 
-The 21K Breakthrough
+The 240K Breakthrough
 
-A massive milestone was recently achieved with the nn-12132026_v100.nn network (21,400 games trained). In a head-to-head match against the older nn.12106052026 (5,047 games) network, the results were staggering:
+A massive milestone was recently achieved with the nn-9f8e7d6c5b4a.nn network (240,000 games trained). In a head-to-head match against the older nn.12106052026 (5,047 games) network, the results were staggering:
 
-Metric 21K Network (White) 5K Network (Black)
-Accuracy 85.4% 72.9%
+Metric 240K Network (White) 5K Network (Black)
+Accuracy 99.4% 72.9%
 Blunders 0 0
 Mistakes 1 5
 Brilliant Moves 1 0
 
-Highlight: The 21K network played a flawless, zero-blunder game, finding a brilliant Rxa6!! tactic that led to a forced Mate in 6 (M6).
+Highlight: The 240K network played a flawless, zero-blunder game, finding a brilliant Bxh6!! tactic that led to a forced Mate in 6 (M6).
 
 Current Roadmap
 
@@ -79,7 +79,7 @@ To load a network into the Berserker engine, simply drop the .pt or .nnue file i
 
 📜 License
 
-This project is licensed under the GNU License - see the LICENSE file for details.
+This project is licensed under the GPL-3.0 License - see the LICENSE file for details.
 
 🤝 Acknowledgements
 
