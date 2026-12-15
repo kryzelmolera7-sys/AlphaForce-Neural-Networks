@@ -62,7 +62,8 @@ Thematic (Berserker/Norse):
 · Framework: PyTorch
 · Training Method: Pure self-play reinforcement learning
 · Move Time: 50ms/move generation
-· Hardware/Parallelization: (Add your hardware details here, e.g., Multi-threaded CPU / CUDA GPU)
+· Hardware/Parallelization: Multi-Threaded GPU/TPU
+
 
 ---
 
